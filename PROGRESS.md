@@ -13,7 +13,7 @@
 
 ## Milestones
 
-- [ ] First lecture completed and documented
+- [x] First lecture completed and documented
 - [x] First local LLM CLI interaction with Ollama
 - [ ] First runnable LLM API example
 - [ ] First automated test
@@ -28,3 +28,5 @@ Send the lecture title, what you learned, any code/errors, and any questions. Ch
 - 2026-11-24: Also tried Phi-3 and GPT-OSS locally; exact tags and comparison results pending.
 
 - 2026-11-24: Course overview slides reviewed; [eight-week curriculum and engineering tracks](ROADMAP.md) documented. Week 1 remains in progress.
+
+- 2026-12-14: Udemy screenshot confirms Week 1 lectures 1–7 marked complete (7/37); lecture 8, OpenAI API key and environment variables, in progress. Windows Git/UV tools previously available; course-specific environment, Cursor configuration and API credentials not yet verified. Mac setup not required on Windows.
