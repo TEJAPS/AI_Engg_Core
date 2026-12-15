@@ -2,7 +2,7 @@
 
 **Date:** 2026-11-24  
 **Course:** AI Engineer Core Track — LLM Engineering  
-**Status:** Local model interaction demonstrated; full Day 1 lecture/notebook not yet confirmed complete.
+**Status:** Completed (learner confirmed completing the instructor's Day 1 notebook on 2026-12-15).
 
 ## Source references
 
@@ -33,7 +33,7 @@
 
 ## Course alignment
 
-The instructor's README suggests `ollama run llama3.2` (or `llama3.2:1b` for a smaller machine). Using Gemma 3 270M is an alternative local-model experiment; don't treat the two models as equivalent or the entire Day 1 as finished.
+The instructor's README suggests `ollama run llama3.2` (or `llama3.2:1b` for a smaller machine). Using Gemma 3 270M is an alternative local-model experiment; don't treat the two models as equivalent.
 
 ## Reproduce locally
 
