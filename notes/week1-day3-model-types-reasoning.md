@@ -36,3 +36,9 @@ Learner's topics: foundation model vs frontier model; model families and their c
 | DeepSeek AI | DeepSeek | DeepSeek Chat |
 
 Supplementary clarification: foundation models are broadly trained and adaptable to downstream tasks; frontier models are at or near leading-edge capabilities. These categories overlap, and neither implies a particular licensing model. Foundation and base model are not strictly synonymous. A chat product is an application around models, potentially including UI, history, orchestration, tools and safety. FDE relevance: build enterprise applications around existing models with RAG, agents, security and evaluation. Product naming follows lecture terminology; current branding not independently verified.
+
+## Lecture notes — Limitations of frontier models
+
+Learner identified three limitations: specialized domains, limited knowledge, and confidently making mistakes.
+
+Supplementary explanation: specialized or proprietary domain expertise may be missing; training knowledge may be outdated or incomplete; models can hallucinate plausible but incorrect information. Mitigations include domain fine-tuning and RAG, retrieval and tool calling for external knowledge, and grounding, evaluations, guardrails and human oversight for reliability. These mitigate rather than eliminate limitations. FDE takeaway: production reliability requires engineering beyond simply integrating a frontier model.
