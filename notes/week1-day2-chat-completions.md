@@ -1,7 +1,7 @@
 # Week 1 · Day 2 — Chat Completions API and OpenAI-compatible endpoints
 
 **Started:** 2026-12-15  
-**Status:** In progress (notebook reviewed; exercises not yet confirmed)  
+**Status:** Day 2 lecture completed; learner moved to Day 3 on 2026-12-15. Individual lab and homework execution not verified.  
 **Instructor notebook:** https://github.com/ed-donner/llm_engineering/blob/main/week1/day2.ipynb
 
 ## Instructor's Day 2 sequence
@@ -96,3 +96,7 @@ Learner reports the sequence: first chat interface, then direct API endpoints, t
 - SDK: `from openai import OpenAI`, instantiate client, call `client.chat.completions.create(model=..., messages=...)`, read `response.choices[0].message.content`.
 
 The SDK abstracts HTTP communication; it does not contain the model. Both programmatic approaches can call the same underlying endpoint. Java analogy (supplementary): WebClient or RestTemplate abstracts lower-level HTTP operations. Lecture progression recorded; actual successful API executions not yet confirmed.
+
+## Final lecture notes — Ollama
+
+Use `ollama serve` to start the server; check http://localhost:11434/ to validate availability. Download a model with `ollama pull llama3.2` and run with `ollama run llama3.2`. `ollama list` and `ollama ps` inspect downloaded and loaded models. Learner moved to Day 3; individual API outputs and homework remain unverified.
