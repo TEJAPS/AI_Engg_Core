@@ -86,3 +86,13 @@ A student model learns from a teacher model, for example through generated outpu
 3. Download model weights and run inference directly: Hugging Face Transformers or a local runtime such as Ollama.
 
 FDE takeaway: choose access method and model based on quality, latency, data governance, cost and operational ownership. Day 1 Ollama experiments illustrate local inference. These are lecture notes, not confirmation of Day 2 lab completion.
+
+## Lecture progression — Chat UI, HTTP endpoint, Python SDK
+
+Learner reports the sequence: first chat interface, then direct API endpoints, then the OpenAI Python package.
+
+- Chat UI: manual prompts and responses.
+- Direct HTTP: Python `requests.post` to `/v1/chat/completions`, bearer authorization, JSON model and messages, parse `choices[0].message.content` from response JSON.
+- SDK: `from openai import OpenAI`, instantiate client, call `client.chat.completions.create(model=..., messages=...)`, read `response.choices[0].message.content`.
+
+The SDK abstracts HTTP communication; it does not contain the model. Both programmatic approaches can call the same underlying endpoint. Java analogy (supplementary): WebClient or RestTemplate abstracts lower-level HTTP operations. Lecture progression recorded; actual successful API executions not yet confirmed.
