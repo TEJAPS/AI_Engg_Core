@@ -2,14 +2,15 @@
 
 **Course:** AI Engineer Core Track: LLM Engineering, RAG, QLoRA, Agents  
 **Start date:** 2026-11-24  
-**Status:** In progress — first Ollama local-model exercise confirmed; Week 1 Day 1 completion not yet confirmed
+**Status:** Week 1 Day 1 completed; Day 2 in progress
 
 ## Learning log
 
 | Date | Section / topic | Status | Notes | Exercise | Questions / next action |
 |---|---|---|---|---|---|
 | 2026-11-24 | Course kickoff and repository setup | Setup complete | [Template](notes/00-notes-template.md) | — | Begin first Udemy lecture |
-| 2026-11-24 | Week 1 Day 1 — Local LLM with Ollama | Hands-on completed; lesson in progress | [Ollama notes](notes/week1-day1-ollama-local-llm.md) | Ran `gemma3:270m` in Windows CMD; multi-turn prompts tested | Continue official Day 1 notebook, confirm lecture completion |
+| 2026-11-24 | Week 1 Day 1 — Local LLM with Ollama | **Completed (confirmed 2026-12-15)** | [Day 1 notes](notes/week1-day1-ollama-local-llm.md) | Ollama experiments; instructor Day 1 notebook reported completed | Begin Day 2 |
+| 2026-12-15 | Week 1 Day 2 — Chat Completions API | **In progress** | [Day 2 notes](notes/week1-day2-chat-completions.md) | HTTP, SDK, Ollama and homework pending | Follow instructor Day 2 notebook |
 
 ## Milestones
 
@@ -30,3 +31,5 @@ Send the lecture title, what you learned, any code/errors, and any questions. Ch
 - 2026-11-24: Course overview slides reviewed; [eight-week curriculum and engineering tracks](ROADMAP.md) documented. Week 1 remains in progress.
 
 - 2026-12-14: Udemy screenshot confirms Week 1 lectures 1–7 marked complete (7/37); lecture 8, OpenAI API key and environment variables, in progress. Windows Git/UV tools previously available; course-specific environment, Cursor configuration and API credentials not yet verified. Mac setup not required on Windows.
+
+- 2026-12-15: Learner explicitly confirmed Day 1 notebook complete and started Day 2. Day 2 exercise completion not yet confirmed.
