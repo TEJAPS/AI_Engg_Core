@@ -57,3 +57,18 @@ Separate application logic from inference provider through configurable endpoint
 - [ ] Ollama API accessed programmatically
 - [ ] Day 1 webpage summarizer migrated to Ollama
 - [ ] Results and issues recorded
+
+## Lecture notes — Frontier models (2026-12-15)
+
+Learner reports the Day 2 lecture starts with closed-source frontier models, followed by open-source models.
+
+| Provider | Model family | Variants mentioned |
+|---|---|---|
+| OpenAI | GPT | GPT family |
+| Anthropic | Claude | Haiku, Sonnet, Opus |
+| Google | Gemini | Gemini family |
+| xAI | Grok | Grok family |
+
+Technical clarification (supplementary): frontier describes leading-edge capabilities, whereas closed-source describes access to model weights and implementation. These are not synonyms. Open-weight models can also be frontier models. Open-weight availability does not necessarily imply a fully open-source license or public training data. Day 1 Ollama experiments provide examples of local open-weight inference.
+
+Next lecture topic: open-source models, including Meta; detailed coverage pending learner notes. No Day 2 lab completion inferred.
