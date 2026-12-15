@@ -1,0 +1,59 @@
+# Week 1 · Day 2 — Chat Completions API and OpenAI-compatible endpoints
+
+**Started:** 2026-12-15  
+**Status:** In progress (notebook reviewed; exercises not yet confirmed)  
+**Instructor notebook:** https://github.com/ed-donner/llm_engineering/blob/main/week1/day2.ipynb
+
+## Instructor's Day 2 sequence
+
+1. Chat Completions API: send a conversation as structured messages and ask the LLM to predict what comes next.
+2. Read `OPENAI_API_KEY` from `.env` with `python-dotenv`.
+3. HTTP request using `requests.post` to `https://api.openai.com/v1/chat/completions`.
+4. Compare with the `OpenAI` Python client (`client.chat.completions.create`).
+5. OpenAI-compatible endpoints, including optional Google Gemini API.
+6. Check the local Ollama server at `http://localhost:11434`.
+7. Pull/use `llama3.2` (or `llama3.2:1b`), call its compatible endpoint at `http://localhost:11434/v1`.
+8. Pull/use `deepseek-r1:1.5b` via Ollama.
+9. Homework: change Day 1 webpage summarization to use an open-source model locally with Ollama instead of OpenAI.
+
+## Notes to fill as exercises are completed
+
+- HTTP request/response JSON, choices, roles:
+- OpenAI Python SDK:
+- Endpoint, model and API key configuration:
+- OpenAI-compatible provider differences:
+- Local Ollama test results:
+- DeepSeek test results:
+- Day 1 summarizer migration:
+- Bugs, solutions and benchmarks:
+
+## Optional reuse of already installed model
+
+The learner has already tried `gemma3:270m`, so for an extra experiment this can be used instead of the instructor's Llama example:
+
+```python
+from openai import OpenAI
+
+client = OpenAI(base_url="http://localhost:11434/v1", api_key="ollama")
+response = client.chat.completions.create(
+    model="gemma3:270m",
+    messages=[{"role": "user", "content": "Tell me a fun fact"}],
+)
+print(response.choices[0].message.content)
+```
+
+This is a suggested adaptation, not yet confirmed as executed.
+
+## FDE perspective
+
+Separate application logic from inference provider through configurable endpoint URL, model ID and credentials. Test provider compatibility, correctness, latency and security rather than assuming all models behave identically.
+
+**Security:** never commit `.env` or API keys; a successful prefix check in the instructor notebook is not proof that a key is valid.
+
+## Completion checklist
+
+- [ ] HTTP Chat Completions request executed
+- [ ] SDK request executed
+- [ ] Ollama API accessed programmatically
+- [ ] Day 1 webpage summarizer migrated to Ollama
+- [ ] Results and issues recorded
