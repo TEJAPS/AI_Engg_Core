@@ -35,3 +35,5 @@ Send the lecture title, what you learned, any code/errors, and any questions. Ch
 - 2026-12-15: Learner explicitly confirmed Day 1 notebook complete and started Day 2. Day 2 exercise completion not yet confirmed.
 
 - 2026-12-15: Day 2 lecture coverage completed; learner moved to Day 3. Individual lab and homework execution remain unverified.
+
+- 2026-12-15: Day 3 lecture notes started: [model types, reasoning and budget forcing](notes/week1-day3-model-types-reasoning.md). Day 3 in progress.
