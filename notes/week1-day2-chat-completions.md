@@ -72,3 +72,17 @@ Learner reports the Day 2 lecture starts with closed-source frontier models, fol
 Technical clarification (supplementary): frontier describes leading-edge capabilities, whereas closed-source describes access to model weights and implementation. These are not synonyms. Open-weight models can also be frontier models. Open-weight availability does not necessarily imply a fully open-source license or public training data. Day 1 Ollama experiments provide examples of local open-weight inference.
 
 Next lecture topic: open-source models, including Meta; detailed coverage pending learner notes. No Day 2 lab completion inferred.
+
+## Lecture notes — Open models, distillation and access methods
+
+Learner's lecture notes: Meta Llama; Mistral AI Mixtral; Alibaba Cloud Qwen; Google Gemma; Microsoft Phi; DeepSeek AI DeepSeek; OpenAI GPT-OSS. Some are more precisely described as open-weight, depending on license and training transparency.
+
+### Knowledge distillation (supplementary explanation)
+A student model learns from a teacher model, for example through generated outputs, reasoning traces or probability distributions. Smaller models can reduce inference cost and memory requirements, but quality must be evaluated. DeepSeek-R1-Distill Qwen/Llama variants illustrate this technique.
+
+### Three ways to use models (lecture notes)
+1. Chat interfaces: interact through a hosted application.
+2. Cloud LLM APIs: provider APIs, AWS Bedrock, Google Vertex AI, Azure ML; LangChain can integrate with these services but is an orchestration framework, not a hosting provider.
+3. Download model weights and run inference directly: Hugging Face Transformers or a local runtime such as Ollama.
+
+FDE takeaway: choose access method and model based on quality, latency, data governance, cost and operational ownership. Day 1 Ollama experiments illustrate local inference. These are lecture notes, not confirmation of Day 2 lab completion.
