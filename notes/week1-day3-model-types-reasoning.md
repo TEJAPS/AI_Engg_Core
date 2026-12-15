@@ -22,3 +22,17 @@
 
 ## Progress
 Lecture notes captured; hands-on exercises and Day 3 completion not yet confirmed.
+
+## Lecture notes — Foundation vs frontier models and chat products
+
+Learner's topics: foundation model vs frontier model; model families and their chat products.
+
+| Provider | Model family | Chat product (lecture terminology) |
+|---|---|---|
+| OpenAI | GPT | ChatGPT |
+| Anthropic | Claude | Claude |
+| Google | Gemini | Gemini / Gemini Advanced |
+| xAI | Grok | Grok |
+| DeepSeek AI | DeepSeek | DeepSeek Chat |
+
+Supplementary clarification: foundation models are broadly trained and adaptable to downstream tasks; frontier models are at or near leading-edge capabilities. These categories overlap, and neither implies a particular licensing model. Foundation and base model are not strictly synonymous. A chat product is an application around models, potentially including UI, history, orchestration, tools and safety. FDE relevance: build enterprise applications around existing models with RAG, agents, security and evaluation. Product naming follows lecture terminology; current branding not independently verified.
