@@ -46,3 +46,7 @@ Supplementary explanation: specialized or proprietary domain expertise may be mi
 ## Lecture progress — 2026-12-16
 
 Learner reports Week 1 Day 3 lecture 24, **Agentic AI in Action: Deep Research, Claude Code, and Agent Mode** (11 min), in progress. Screenshot also shows lecture 23, Testing Claude, Gemini, Grok & DeepSeek with ChatGPT Deep Research (12 min), unchecked; completion not independently confirmed. Lecture 24 content and exercises pending learner notes.
+
+## Course resource — Outsmart LLM competition game (2026-12-16)
+
+Learner reports the instructor discusses the LLM competition game as part of frontier models: https://edwarddonner.com/outsmart/ . Game mechanics and results not yet inspected or confirmed. Supplementary FDE connection: comparative model evaluation, including reasoning, instruction following, accuracy, creativity and consistency; these are suggested evaluation dimensions, not verified game rules.
