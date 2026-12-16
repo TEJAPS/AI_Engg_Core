@@ -16,3 +16,9 @@ Tokenization, embeddings, positional information, self-attention, transformer bl
 Learner timeline: 2017 Attention Is All You Need introduced Transformer architecture; 2018 GPT-1; 2019 GPT-2; 2020 GPT-3; 2022 RLHF and ChatGPT; 2023 GPT-4; 2024 GPT-4o.
 
 Supplementary context: GPT-1 117M parameters, GPT-2 largest variant 1.5B, GPT-3 largest variant 175B (~1496x GPT-1). GPT-4 and GPT-4o parameter counts not officially disclosed. RLHF helped align instruction-following behavior; GPT-4o introduced native multimodal capabilities. GPT stands for Generative Pre-trained Transformer. Original Transformer paper: https://arxiv.org/abs/1706.03762 . Supplementary historical details not independently source-verified in this session. Day 4 remains in progress.
+
+## Lecture notes — Transformer advantages and alternative architectures
+
+Learner notes: Transformer architecture is scalable, supports more parameters and efficient processing. Alternatives mentioned: 'space architectures' and hybrid architecture. Interpreted 'space architectures' as State Space Models (SSMs), pending confirmation.
+
+Supplementary explanation: Transformers enable parallel token processing during training and distributed scaling; standard full attention scales quadratically with sequence length and autoregressive generation remains sequential. SSMs (e.g. Mamba, Mamba-2) update a state and can scale linearly with sequence length. Hybrid architectures (e.g. Jamba, Zamba) combine attention and SSM layers. Actual performance depends on implementation and workload. FDE relevance: evaluate latency, memory, context performance, accuracy and cost. Examples and explanations are supplementary, not verified lecture content.
