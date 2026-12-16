@@ -34,3 +34,9 @@ Supplementary clarification: LSTM uses gated cell and hidden states to mitigate 
 Learner notes: GPT, Llama and DeepSeek parameter scaling; GPT-1 117M, GPT-2 1.5B, GPT-3 175B, GPT-4 1.76T, latest frontier models up to 10T. Clarification: GPT-4 1.76T is an unofficial estimate, and 10T is an unverified lecture figure, not a confirmed current maximum.
 
 Supplementary context: parameters are learned numerical values (weights/biases). Llama 2 variants 7B/13B/70B; Llama 3.1 8B/70B/405B; DeepSeek-V3 and full DeepSeek-R1 671B total, 37B active per token. Mixture of Experts activates a subset per token, reducing compute relative to activating all weights but not eliminating storage requirements. FDE relevance: memory, latency, cost, accuracy and deployment constraints; larger does not necessarily mean better. Supplementary figures not independently source-verified this session.
+
+## Lecture notes — Introducing tokens
+
+Learner notes: initial neural language models predicted the next character in a sequence; later word-level models predicted the next word; the breakthrough was using chunks of text called tokens.
+
+Supplementary clarification: character-, word- and subword-level approaches coexist; modern subword tokenizers can represent whole words, word fragments, punctuation, whitespace or byte-level units. Character-level models have small vocabularies but longer sequences; word-level models have large vocabularies and unfamiliar-word challenges; subword approaches balance vocabulary and sequence length. Tokenizer maps text to token IDs, which are mapped to embeddings for transformer processing. Examples are illustrative, not verified tokenizer output. Rough English estimate: 1000 tokens ~750 words, varies by model/language/content. FDE relevance: token budgets, API costs, context windows, RAG chunking and latency.
