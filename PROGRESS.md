@@ -37,3 +37,7 @@ Send the lecture title, what you learned, any code/errors, and any questions. Ch
 - 2026-12-15: Day 2 lecture coverage completed; learner moved to Day 3. Individual lab and homework execution remain unverified.
 
 - 2026-12-15: Day 3 lecture notes started: [model types, reasoning and budget forcing](notes/week1-day3-model-types-reasoning.md). Day 3 in progress.
+
+## Lecture progress — 2026-12-16
+
+Learner reports Week 1 Day 3 lecture 24, **Agentic AI in Action: Deep Research, Claude Code, and Agent Mode** (11 min), in progress. Screenshot also shows lecture 23, Testing Claude, Gemini, Grok & DeepSeek with ChatGPT Deep Research (12 min), unchecked; completion not independently confirmed. Lecture 24 content and exercises pending learner notes.
