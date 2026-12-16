@@ -42,3 +42,7 @@ Supplementary clarification: foundation models are broadly trained and adaptable
 Learner identified three limitations: specialized domains, limited knowledge, and confidently making mistakes.
 
 Supplementary explanation: specialized or proprietary domain expertise may be missing; training knowledge may be outdated or incomplete; models can hallucinate plausible but incorrect information. Mitigations include domain fine-tuning and RAG, retrieval and tool calling for external knowledge, and grounding, evaluations, guardrails and human oversight for reliability. These mitigate rather than eliminate limitations. FDE takeaway: production reliability requires engineering beyond simply integrating a frontier model.
+
+## Lecture progress — 2026-12-16
+
+Learner reports Week 1 Day 3 lecture 24, **Agentic AI in Action: Deep Research, Claude Code, and Agent Mode** (11 min), in progress. Screenshot also shows lecture 23, Testing Claude, Gemini, Grok & DeepSeek with ChatGPT Deep Research (12 min), unchecked; completion not independently confirmed. Lecture 24 content and exercises pending learner notes.
