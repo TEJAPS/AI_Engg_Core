@@ -28,3 +28,9 @@ Supplementary explanation: Transformers enable parallel token processing during 
 Learner notes: LSTM is a type of RNN, discussed for deeper understanding and compared favorably with Transformers, but parallel processing was a limitation. Along the way: prompt engineers; copilots (Microsoft Copilot, GitHub Copilot); context engineering (RAG); agentic AI (Claude Code, Cursor Agents).
 
 Supplementary clarification: LSTM uses gated cell and hidden states to mitigate vanishing gradients and retain sequence information. Recurrent state dependencies limit parallelization across sequence positions. Transformers support parallel token processing during training, though autoregressive generation is sequential. LSTM can outperform Transformers on some workloads but is not universally better. Context engineering encompasses RAG, memory, instructions and tool results. Agentic AI combines these with planning, tool execution and feedback. These approaches coexist rather than strictly replacing each other. FDE relevance: combine prompts, context, tools, security and evaluation for reliable deployments.
+
+## Lecture notes — Parameter scaling from millions to trillions
+
+Learner notes: GPT, Llama and DeepSeek parameter scaling; GPT-1 117M, GPT-2 1.5B, GPT-3 175B, GPT-4 1.76T, latest frontier models up to 10T. Clarification: GPT-4 1.76T is an unofficial estimate, and 10T is an unverified lecture figure, not a confirmed current maximum.
+
+Supplementary context: parameters are learned numerical values (weights/biases). Llama 2 variants 7B/13B/70B; Llama 3.1 8B/70B/405B; DeepSeek-V3 and full DeepSeek-R1 671B total, 37B active per token. Mixture of Experts activates a subset per token, reducing compute relative to activating all weights but not eliminating storage requirements. FDE relevance: memory, latency, cost, accuracy and deployment constraints; larger does not necessarily mean better. Supplementary figures not independently source-verified this session.
