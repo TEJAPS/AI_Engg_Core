@@ -2,7 +2,7 @@
 
 **Course:** AI Engineer Core Track: LLM Engineering, RAG, QLoRA, Agents  
 **Start date:** 2026-11-24  
-**Status:** Week 1 Days 1–2 lecture coverage completed; Day 3 started
+**Status:** Week 1 Days 1–3 lecture coverage completed; Day 4 started
 
 ## Learning log
 
@@ -41,3 +41,5 @@ Send the lecture title, what you learned, any code/errors, and any questions. Ch
 ## Lecture progress — 2026-12-16
 
 Learner reports Week 1 Day 3 lecture 24, **Agentic AI in Action: Deep Research, Claude Code, and Agent Mode** (11 min), in progress. Screenshot also shows lecture 23, Testing Claude, Gemini, Grok & DeepSeek with ChatGPT Deep Research (12 min), unchecked; completion not independently confirmed. Lecture 24 content and exercises pending learner notes.
+
+- 2026-12-16: Learner moved to Day 4, Understanding Transformers. Day 3 lecture coverage treated as complete based on transition; individual exercises and lecture checkbox completion unverified. [Day 4 notes]( https://github.com/TEJAPS/AI_Engg_Core/blob/main/notes/week1-day4-transformers.md).
