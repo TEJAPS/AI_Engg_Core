@@ -1,7 +1,7 @@
 # Week 1 · Day 3 — Model types and reasoning
 
 **Started:** 2026-12-15
-**Status:** In progress
+**Status:** Lecture coverage completed by transition to Day 4; individual exercises unverified
 
 ## Learner lecture notes
 - Base models: sequence completion / next-token prediction.
@@ -50,3 +50,5 @@ Learner reports Week 1 Day 3 lecture 24, **Agentic AI in Action: Deep Research, 
 ## Course resource — Outsmart LLM competition game (2026-12-16)
 
 Learner reports the instructor discusses the LLM competition game as part of frontier models: https://edwarddonner.com/outsmart/ . Game mechanics and results not yet inspected or confirmed. Supplementary FDE connection: comparative model evaluation, including reasoning, instruction following, accuracy, creativity and consistency; these are suggested evaluation dimensions, not verified game rules.
+
+- 2026-12-16: Learner moved to Day 4, Understanding Transformers. Day 3 lecture coverage treated as complete based on transition; individual exercises and lecture checkbox completion unverified. [Day 4 notes]( https://github.com/TEJAPS/AI_Engg_Core/blob/main/notes/week1-day4-transformers.md).
